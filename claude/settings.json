@@ -46,6 +46,7 @@
   },
   "alwaysThinkingEnabled": true,
   "tui": "fullscreen",
+  "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "inputNeededNotifEnabled": true
+  "idleCompaction": false
 }
